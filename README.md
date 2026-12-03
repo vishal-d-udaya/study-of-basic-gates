@@ -64,9 +64,26 @@ Y= A⊕B
 
 **PROGRAM**
 
-Program for logic gates and verify its truth table in quartus using Verilog programming
+```Program for logic gates and verify its truth table in quartus using Verilog programming```
+```
+module GATES_TT(
+    input A, B,
+    output Y_AND, Y_OR, Y_NOT, Y_NAND, Y_NOR, Y_XOR, Y_XNOR
+);
 
- Developed by: RegisterNumber: 
+    assign Y_AND  = A & B;
+    assign Y_OR   = A | B;
+    assign Y_NOT  = ~A;
+    assign Y_NAND = ~(A & B);
+    assign Y_NOR  = ~(A | B);
+    assign Y_XOR  = A ^ B;
+    assign Y_XNOR = ~(A ^ B);
+
+endmodule
+```
+
+
+ Developed by: RegisterNumber: 26010599
  
 **Logic symbol & Truthtable**
 
@@ -75,5 +92,6 @@ Program for logic gates and verify its truth table in quartus using Verilog prog
 **RTL**
 
 **Result:**
+Thus, the Verilog HDL program for all basic logic gates (AND, OR, NOT, NAND, NOR, Ex-OR, and Ex-NOR) was written, simulated, and synthesized in Quartus Prime, and their truth tables and RTL schematics were successfully verified.
 
 
